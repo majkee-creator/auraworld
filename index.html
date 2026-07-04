@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#05060a" />
+  <meta name="description" content="Meet Aura — the AI companion that can talk, see and understand." />
+
+  <title>Aura — Hi. I’m Aura.</title>
+
+  <link rel="icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <meta property="og:title" content="Aura — Hi. I’m Aura." />
+  <meta property="og:description" content="The AI companion that can talk, see and understand." />
+  <meta property="og:image" content="assets/social-preview.png" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Aura home">
+      <img src="assets/favicon-32x32.png" alt="" />
+      <span>Aura</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#conversation">Talk</a>
+      <a href="#vision">See</a>
+      <a href="#pricing">Plans</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="meet">
+      <p class="eyebrow reveal">If Apple and OpenAI had a baby...</p>
+      <h1 class="reveal">Hi. I’m Aura.</h1>
+      <p class="hero-subtitle reveal">The AI companion that can talk, see and understand.</p>
+
+      <div class="orb-stage reveal" aria-label="Living Aura orb">
+        <div class="living-orb" id="auraOrb">
+          <img src="assets/aura-orb-icon.png" alt="Aura orb" />
+          <span class="orb-aura"></span>
+          <span class="orb-breath"></span>
+        </div>
+      </div>
+
+      <div class="hero-actions reveal">
+        <a class="button primary" href="#pricing">Meet Aura</a>
+        <a class="button ghost" href="#conversation">See what she does</a>
+      </div>
+    </section>
+
+    <section class="section feeling reveal">
+      <p class="large-line">Not a tool.</p>
+      <p class="large-line muted">A presence.</p>
+    </section>
+
+    <section class="section split" id="conversation">
+      <div class="copy reveal">
+        <p class="eyebrow">Conversation</p>
+        <h2>Just talk.</h2>
+        <p>Aura listens, understands and replies like a real companion.</p>
+      </div>
+      <div class="phone-card reveal">
+        <div class="phone-top"></div>
+        <div class="mini-orb alive"></div>
+        <div class="chat-line user">How was your day?</div>
+        <div class="chat-line aura">Better now that you’re here.</div>
+        <div class="wave"></div>
+      </div>
+    </section>
+
+    <section class="section split reverse" id="vision">
+      <div class="copy reveal">
+        <p class="eyebrow">Vision</p>
+        <h2>See together.</h2>
+        <p>Aura only looks when you ask. Show her your world and she understands the moment.</p>
+      </div>
+      <div class="vision-card reveal">
+        <div class="camera-glow"></div>
+        <p>“What is this place?”</p>
+      </div>
+    </section>
+
+    <section class="section explore reveal">
+      <p class="eyebrow">Explore</p>
+      <h2>Ask anything.</h2>
+      <p>Life, ideas, places, questions, feelings. Aura helps you understand what is around you.</p>
+    </section>
+
+    <section class="section pricing" id="pricing">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Choose your Aura</p>
+        <h2>Simple plans.</h2>
+      </div>
+
+      <div class="plans">
+        <article class="plan reveal">
+          <h3>Free</h3>
+          <p>Experience Aura with limited access.</p>
+          <strong>€0</strong>
+        </article>
+        <article class="plan reveal featured">
+          <span class="badge">Brain+</span>
+          <h3>Brain+</h3>
+          <p>More access. More understanding.</p>
+          <strong>€9.99 <small>/ month</small></strong>
+        </article>
+        <article class="plan reveal companion">
+          <span class="badge">Best</span>
+          <h3>Companion</h3>
+          <p>Full experience. Talk, see and explore without limits.</p>
+          <strong>€29.99 <small>/ month</small></strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section privacy reveal">
+      <div class="lock">⌘</div>
+      <h2>Your privacy is everything.</h2>
+      <p>Aura only looks when you ask. Your data stays yours.</p>
+      <a href="privacy.html">Read privacy</a>
+    </section>
+
+    <section class="section final-cta reveal">
+      <div class="mini-orb big alive"></div>
+      <h2>Ready to meet Aura?</h2>
+      <p>Download the app and start your journey.</p>
+      <a class="button primary" href="#pricing">Meet Aura</a>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Aura World</span>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html">Support</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
