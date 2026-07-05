@@ -8,10 +8,10 @@
 
   <title>Aura — Hi. I’m Aura.</title>
 
-  <link rel="icon" href="favicon.ico?v=4" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=4" />
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=4" />
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=4" />
+  <link rel="icon" href="favicon.ico?v=5" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=5" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=5" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=5" />
   <link rel="manifest" href="site.webmanifest" />
 
   <meta property="og:title" content="Aura — Hi. I’m Aura." />
@@ -21,20 +21,22 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
   <div class="noise" aria-hidden="true"></div>
 
-  <header class="site-header">
+  <header class="site-header" id="siteHeader">
     <a class="brand" href="index.html" aria-label="Aura home">
       <img src="assets/favicon-32x32.png" alt="" />
       <span>Aura</span>
     </a>
+
     <nav class="nav" aria-label="Main navigation">
-      <a href="#conversation">Talk</a>
-      <a href="#vision">See</a>
+      <a href="#how-look">Vision</a>
+      <a href="#moments">Moments</a>
       <a href="#beta">Beta</a>
       <a href="privacy.html">Privacy</a>
     </nav>
@@ -42,11 +44,7 @@
 
   <main>
     <section class="hero section" id="meet">
-      <p class="eyebrow reveal">If Apple and OpenAI had a baby...</p>
-      <h1 class="reveal">Hi. I’m Aura.</h1>
-      <p class="hero-subtitle reveal">The AI companion that can talk, see and understand.</p>
-
-      <div class="orb-stage reveal" aria-label="Living Aura orb">
+      <div class="orb-stage hero-orb-stage" aria-label="Living Aura orb">
         <div class="living-orb" id="auraOrb">
           <img src="assets/aura-orb-transparent.png" alt="Aura orb" />
           <span class="orb-aura"></span>
@@ -54,83 +52,97 @@
         </div>
       </div>
 
-      <div class="hero-actions reveal">
-        <a class="button primary" href="https://testflight.apple.com/join/fQhd4GSM" target="_blank" rel="noopener noreferrer">Join Aura Beta</a>
-        <a class="button ghost" href="#conversation">See what she does</a>
+      <div class="hero-copy">
+        <h1>Hi.<br>I’m Aura.</h1>
+        <p class="hero-subtitle">
+          The AI companion that sees, listens and understands.
+        </p>
+      </div>
+
+      <div class="hero-actions">
+        <a class="button primary" href="https://testflight.apple.com/join/fQhd4GSM" target="_blank" rel="noopener noreferrer">
+          Join Aura Beta
+        </a>
       </div>
     </section>
 
-    <section class="section feeling reveal">
-      <p class="large-line">Not a tool.</p>
-      <p class="large-line muted">A presence.</p>
-    </section>
+    <section class="section how-look" id="how-look">
+      <div class="section-heading reveal">
+        <p class="eyebrow">First moment</p>
+        <h2>How do I look?</h2>
+      </div>
 
-    <section class="section split" id="conversation">
-      <div class="copy reveal">
-        <p class="eyebrow">Conversation</p>
-        <h2>Just talk.</h2>
-        <p>Aura listens, understands and replies like a real companion.</p>
-      </div>
-      <div class="phone-card reveal">
-        <div class="phone-top"></div>
-        <div class="mini-orb alive"></div>
-        <div class="chat-line user">How was your day?</div>
-        <div class="chat-line aura">Better now that you’re here.</div>
-        <div class="wave"></div>
-      </div>
-    </section>
+      <div class="iphone-moment reveal">
+        <div class="iphone-frame">
+          <div class="phone-camera"></div>
 
-    <section class="section split reverse" id="vision">
-      <div class="copy reveal">
-        <p class="eyebrow">Vision</p>
-        <h2>See together.</h2>
-        <p>Aura only looks when you ask. Show her your world and she understands the moment.</p>
-      </div>
-      <div class="vision-card reveal" aria-label="A person holding a phone, showing Aura understanding a monument">
-        <div class="vision-overlay">
-          <span class="mini-orb vision-orb alive"></span>
-          <p class="question">“What is this place?”</p>
+          <div class="phone-photo">
+            <div class="phone-orb"></div>
+
+            <div class="floating-message user-message">
+              How do I look?
+            </div>
+
+            <div class="floating-message aura-message">
+              You look great. The green jacket really suits you — I’d go with the darker jeans.
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section explore reveal">
-      <p class="eyebrow">Explore</p>
-      <h2>Ask anything.</h2>
-      <p>Life, ideas, places, questions, feelings. Aura helps you understand what is around you.</p>
+    <section class="section feeling reveal">
+      <p class="large-line">No prompts.</p>
+      <p class="large-line">No typing.</p>
+      <p class="large-line muted">Just talk.</p>
     </section>
 
-    <section class="section pricing" id="beta">
+    <section class="section moments" id="moments">
       <div class="section-heading reveal">
-        <p class="eyebrow">Public Beta</p>
-        <h2>Join Aura before everyone else.</h2>
-        <p>
-          Aura is currently available through TestFlight while we prepare for the official App Store release.
-        </p>
+        <p class="eyebrow">Real moments</p>
+        <h2>Show Aura your world.</h2>
       </div>
 
-      <div class="plans">
-        <article class="plan reveal featured">
-          <span class="badge">Beta</span>
-          <h3>Aura Beta</h3>
-          <p>Try real-time conversations, camera vision and the first version of Aura Companion.</p>
-          <a class="button primary" href="https://testflight.apple.com/join/fQhd4GSM" target="_blank" rel="noopener noreferrer">Download Beta</a>
+      <div class="moment-grid">
+        <article class="moment-card reveal">
+          <span>📍</span>
+          <h3>What is this place?</h3>
+        </article>
+
+        <article class="moment-card reveal">
+          <span>🌿</span>
+          <h3>What’s wrong with my plant?</h3>
+        </article>
+
+        <article class="moment-card reveal">
+          <span>🍳</span>
+          <h3>What can I cook?</h3>
+        </article>
+
+        <article class="moment-card reveal">
+          <span>👟</span>
+          <h3>Which shoes look better?</h3>
+        </article>
+
+        <article class="moment-card reveal">
+          <span>📄</span>
+          <h3>Can you explain this?</h3>
+        </article>
+
+        <article class="moment-card reveal">
+          <span>🌅</span>
+          <h3>Beautiful, isn’t it?</h3>
         </article>
       </div>
     </section>
 
-    <section class="section privacy reveal">
-      <div class="lock">⌘</div>
-      <h2>Your privacy is everything.</h2>
-      <p>Aura only looks when you ask. Your data stays yours.</p>
-      <a href="privacy.html">Read privacy</a>
-    </section>
-
-    <section class="section final-cta reveal">
+    <section class="section final-cta reveal" id="beta">
       <div class="mini-orb big alive"></div>
-      <h2>Ready to meet Aura?</h2>
-      <p>Join the beta on TestFlight and start your journey.</p>
-      <a class="button primary" href="https://testflight.apple.com/join/fQhd4GSM" target="_blank" rel="noopener noreferrer">Download Beta</a>
+      <h2>Experience AI that sees, listens and understands.</h2>
+      <p>Join Aura Beta on TestFlight.</p>
+      <a class="button primary" href="https://testflight.apple.com/join/fQhd4GSM" target="_blank" rel="noopener noreferrer">
+        Join Aura Beta
+      </a>
     </section>
   </main>
 
