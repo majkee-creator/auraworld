@@ -4,16 +4,12 @@
   --muted: rgba(248, 245, 255, 0.62);
   --soft: rgba(248, 245, 255, 0.34);
   --line: rgba(255, 255, 255, 0.11);
-  --glass: rgba(255, 255, 255, 0.055);
-  --glass-strong: rgba(255, 255, 255, 0.095);
   --purple: #b144ff;
   --blue: #18b8ff;
   --radius: 32px;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html {
   scroll-behavior: smooth;
@@ -24,8 +20,8 @@ body {
   margin: 0;
   font-family: Inter, -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
   background:
-    radial-gradient(circle at 50% -14%, rgba(137, 64, 255, 0.24), transparent 34rem),
-    radial-gradient(circle at 82% 16%, rgba(24, 184, 255, 0.11), transparent 26rem),
+    radial-gradient(circle at 50% -16%, rgba(137, 64, 255, 0.22), transparent 36rem),
+    radial-gradient(circle at 82% 14%, rgba(24, 184, 255, 0.09), transparent 28rem),
     #05060a;
   color: var(--text);
   overflow-x: hidden;
@@ -41,12 +37,12 @@ a {
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  opacity: 0.11;
+  opacity: 0.09;
   background-image:
-    linear-gradient(rgba(255,255,255,.026) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.018) 1px, transparent 1px);
-  background-size: 44px 44px;
-  mask-image: radial-gradient(circle at center, black, transparent 78%);
+    linear-gradient(rgba(255,255,255,.024) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.016) 1px, transparent 1px);
+  background-size: 46px 46px;
+  mask-image: radial-gradient(circle at center, black, transparent 80%);
 }
 
 main,
@@ -56,7 +52,6 @@ footer,
   z-index: 1;
 }
 
-/* Header appears after Aura introduces herself */
 .site-header {
   position: fixed;
   top: 14px;
@@ -67,15 +62,15 @@ footer,
   align-items: center;
   justify-content: space-between;
   padding: 8px 10px;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(255,255,255,.09);
   border-radius: 999px;
-  background: rgba(5, 6, 10, 0.46);
-  backdrop-filter: blur(26px);
-  -webkit-backdrop-filter: blur(26px);
+  background: rgba(5, 6, 10, 0.34);
+  backdrop-filter: blur(34px);
+  -webkit-backdrop-filter: blur(34px);
   opacity: 0;
   transform: translateY(-10px);
   animation: navArrive 900ms ease forwards;
-  animation-delay: 4.9s;
+  animation-delay: 6.1s;
 }
 
 .brand {
@@ -103,22 +98,18 @@ footer,
   gap: 13px;
   font-size: 12px;
   font-weight: 600;
-  color: rgba(248,245,255,.56);
+  color: rgba(248,245,255,.54);
 }
 
 .nav a {
   transition: color 240ms ease;
 }
 
-.nav a:hover {
-  color: white;
-}
-
+.nav a:hover,
 .nav a:last-child {
   color: white;
 }
 
-/* Base sections */
 .section {
   width: min(1120px, 100%);
   margin: 0 auto;
@@ -132,19 +123,19 @@ footer,
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 86px 18px 56px;
+  padding: 70px 18px 54px;
   overflow: hidden;
 }
 
 .hero-orb-stage {
-  width: min(112vw, 560px);
+  width: min(138vw, 590px);
   aspect-ratio: 1;
   display: grid;
   place-items: center;
-  margin: -34px auto 2px;
+  margin: -46px auto -12px;
   opacity: 0;
-  transform: scale(.82);
-  animation: orbWake 1400ms cubic-bezier(.16, 1, .3, 1) forwards;
+  transform: scale(.72);
+  animation: orbWake 1500ms cubic-bezier(.16, 1, .3, 1) forwards;
   animation-delay: .35s;
 }
 
@@ -157,14 +148,14 @@ footer,
   position: absolute;
   bottom: 8%;
   left: 50%;
-  width: 42%;
+  width: 40%;
   height: 8%;
   border-radius: 999px;
   transform: translateX(-50%);
   background: linear-gradient(90deg, var(--purple), var(--blue));
-  filter: blur(18px);
-  opacity: .62;
-  animation: shadowBreath 5.6s ease-in-out infinite;
+  filter: blur(20px);
+  opacity: .52;
+  animation: shadowBreath 5.8s ease-in-out infinite;
 }
 
 .living-orb {
@@ -173,7 +164,7 @@ footer,
   height: 100%;
   border-radius: 50%;
   transform-style: preserve-3d;
-  animation: floatOrb 7.8s ease-in-out infinite;
+  animation: floatOrb 8.2s ease-in-out infinite;
 }
 
 .living-orb img {
@@ -183,9 +174,9 @@ footer,
   height: 100%;
   object-fit: contain;
   filter:
-    drop-shadow(0 0 26px rgba(177,68,255,.78))
-    drop-shadow(0 0 52px rgba(24,184,255,.28));
-  animation: auraBreath 5.6s ease-in-out infinite;
+    drop-shadow(0 0 26px rgba(177,68,255,.76))
+    drop-shadow(0 0 54px rgba(24,184,255,.26));
+  animation: auraBreath 5.8s ease-in-out infinite;
 }
 
 .orb-aura,
@@ -197,11 +188,11 @@ footer,
 
 .orb-aura {
   inset: 18%;
-  border: 1px solid rgba(255,255,255,.20);
+  border: 1px solid rgba(255,255,255,.18);
   box-shadow:
-    inset 0 0 48px rgba(177,68,255,.18),
-    0 0 72px rgba(24,184,255,.12);
-  opacity: .75;
+    inset 0 0 48px rgba(177,68,255,.16),
+    0 0 74px rgba(24,184,255,.10);
+  opacity: .65;
 }
 
 .orb-breath {
@@ -209,21 +200,21 @@ footer,
   background: conic-gradient(
     from 120deg,
     transparent,
-    rgba(177,68,255,.20),
+    rgba(177,68,255,.18),
     transparent,
-    rgba(24,184,255,.14),
+    rgba(24,184,255,.12),
     transparent
   );
-  filter: blur(14px);
+  filter: blur(15px);
   mix-blend-mode: screen;
-  animation: pulseOpacity 5.6s ease-in-out infinite;
+  animation: pulseOpacity 5.8s ease-in-out infinite;
 }
 
 .hero-copy {
   opacity: 0;
   transform: translateY(12px);
   animation: textArrive 1100ms ease forwards;
-  animation-delay: 2.25s;
+  animation-delay: 2.8s;
 }
 
 h1,
@@ -235,9 +226,9 @@ p {
 
 h1 {
   margin-bottom: 0;
-  font-size: clamp(64px, 18vw, 138px);
-  line-height: .88;
-  letter-spacing: -.078em;
+  font-size: clamp(70px, 20vw, 146px);
+  line-height: .86;
+  letter-spacing: -.082em;
   font-weight: 900;
 }
 
@@ -263,24 +254,24 @@ p {
 }
 
 .hero-subtitle {
-  max-width: 390px;
+  max-width: 360px;
   margin: 24px auto 0;
-  color: rgba(248,245,255,.82);
-  font-size: clamp(22px, 6.2vw, 34px);
-  line-height: 1.12;
-  letter-spacing: -.05em;
-  font-weight: 700;
+  color: rgba(248,245,255,.78);
+  font-size: clamp(24px, 7vw, 33px);
+  line-height: 1.1;
+  letter-spacing: -.055em;
+  font-weight: 760;
 }
 
 .hero-actions {
   width: 100%;
   display: flex;
   justify-content: center;
-  margin-top: 28px;
+  margin-top: 30px;
   opacity: 0;
   transform: translateY(12px);
   animation: textArrive 900ms ease forwards;
-  animation-delay: 3.55s;
+  animation-delay: 4.6s;
 }
 
 .button {
@@ -309,27 +300,26 @@ p {
 }
 
 .primary {
-  color: #05060a;
-  background: rgba(255,255,255,.92);
+  color: white;
+  background: rgba(255,255,255,.105);
+  border-color: rgba(255,255,255,.18);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
   box-shadow:
-    0 0 34px rgba(177,68,255,.20),
+    inset 0 1px 0 rgba(255,255,255,.12),
+    0 0 34px rgba(177,68,255,.16),
     0 12px 42px rgba(0,0,0,.28);
 }
 
 .primary:hover {
-  background: white;
+  background: rgba(255,255,255,.16);
+  border-color: rgba(255,255,255,.28);
   box-shadow:
-    0 0 44px rgba(177,68,255,.28),
+    inset 0 1px 0 rgba(255,255,255,.16),
+    0 0 44px rgba(177,68,255,.24),
     0 16px 54px rgba(0,0,0,.34);
 }
 
-.ghost {
-  color: white;
-  border-color: var(--line);
-  background: rgba(255,255,255,.045);
-}
-
-/* Reveal */
 .reveal {
   opacity: 0;
   transform: translateY(22px);
@@ -341,7 +331,6 @@ p {
   transform: translateY(0);
 }
 
-/* How do I look */
 .section-heading {
   text-align: center;
   margin-bottom: 30px;
@@ -473,7 +462,6 @@ p {
     0 0 42px rgba(177,68,255,.22);
 }
 
-/* Big typography */
 .feeling {
   text-align: center;
   padding-top: 86px;
@@ -493,7 +481,6 @@ p {
   color: rgba(255,255,255,.28);
 }
 
-/* Moments */
 .moments {
   padding-top: 72px;
 }
@@ -528,7 +515,6 @@ p {
   max-width: 260px;
 }
 
-/* Final CTA */
 .final-cta {
   text-align: center;
   border: 1px solid var(--line);
@@ -570,7 +556,6 @@ p {
   margin: 0 auto 22px;
 }
 
-/* Footer */
 footer {
   width: min(1120px, 100%);
   margin: 0 auto;
@@ -582,7 +567,6 @@ footer {
   font-size: 12px;
 }
 
-/* Animations */
 @keyframes orbWake {
   from {
     opacity: 0;
@@ -681,7 +665,6 @@ footer {
   }
 }
 
-/* Desktop refinement */
 @media (min-width: 760px) {
   .site-header {
     top: 24px;
@@ -695,12 +678,12 @@ footer {
   }
 
   .hero-orb-stage {
-    width: min(64vw, 620px);
-    margin-top: -42px;
+    width: min(72vw, 720px);
+    margin-top: -52px;
   }
 
   .hero-subtitle {
-    max-width: 620px;
+    max-width: 560px;
   }
 
   .section {
@@ -731,7 +714,6 @@ footer {
   }
 }
 
-/* Mobile-first tuning */
 @media (max-width: 560px) {
   .brand span {
     display: none;
@@ -748,23 +730,23 @@ footer {
   }
 
   .hero {
-    padding-top: 68px;
+    padding-top: 62px;
     padding-bottom: 48px;
   }
 
   .hero-orb-stage {
-    width: min(122vw, 520px);
-    margin-top: -24px;
-    margin-bottom: -8px;
+    width: min(138vw, 590px);
+    margin-top: -32px;
+    margin-bottom: -16px;
   }
 
   h1 {
-    font-size: clamp(70px, 20vw, 92px);
+    font-size: clamp(74px, 21vw, 98px);
   }
 
   .hero-subtitle {
-    max-width: 340px;
-    font-size: clamp(25px, 7vw, 31px);
+    max-width: 330px;
+    font-size: clamp(26px, 7.2vw, 32px);
   }
 
   .hero-actions .button {
@@ -793,7 +775,6 @@ footer {
   }
 }
 
-/* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
