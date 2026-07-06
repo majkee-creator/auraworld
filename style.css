@@ -70,7 +70,7 @@ footer,
   opacity: 0;
   transform: translateY(-10px);
   animation: navArrive 900ms ease forwards;
-  animation-delay: 6.1s;
+  animation-delay: 3.8s;
 }
 
 .brand {
@@ -124,6 +124,7 @@ footer,
   justify-content: center;
   text-align: center;
   padding: 70px 18px 54px;
+  position: relative;
   overflow: hidden;
 }
 
@@ -136,6 +137,8 @@ footer,
   opacity: 0;
   transform: scale(.72);
   animation: orbWake 1500ms cubic-bezier(.16, 1, .3, 1) forwards;
+  position: relative;
+  z-index: 1;
   animation-delay: .35s;
 }
 
@@ -214,7 +217,13 @@ footer,
   opacity: 0;
   transform: translateY(12px);
   animation: textArrive 1100ms ease forwards;
-  animation-delay: 2.8s;
+  position: relative;
+  z-index: 5;
+  margin-top: -46px;
+  opacity: 0;
+  transform: translateY(18px);
+  animation: textArrive 1100ms ease forwards;
+  animation-delay: 1.9s;
 }
 
 h1,
@@ -230,6 +239,12 @@ h1 {
   line-height: .86;
   letter-spacing: -.082em;
   font-weight: 900;
+  color: #ffffff;
+  text-shadow:
+    0 0 18px rgba(255,255,255,.42),
+    0 0 44px rgba(177,68,255,.55),
+    0 0 78px rgba(24,184,255,.28),
+    0 8px 38px rgba(0,0,0,.85);
 }
 
 h2 {
@@ -256,7 +271,10 @@ p {
 .hero-subtitle {
   max-width: 360px;
   margin: 24px auto 0;
-  color: rgba(248,245,255,.78);
+  color: rgba(255,255,255,.9);
+  text-shadow:
+    0 0 24px rgba(177,68,255,.35),
+    0 8px 32px rgba(0,0,0,.8);
   font-size: clamp(24px, 7vw, 33px);
   line-height: 1.1;
   letter-spacing: -.055em;
@@ -271,7 +289,9 @@ p {
   opacity: 0;
   transform: translateY(12px);
   animation: textArrive 900ms ease forwards;
-  animation-delay: 4.6s;
+  position: relative;
+  z-index: 6;
+  animation-delay: 3s;
 }
 
 .button {
@@ -740,8 +760,12 @@ footer {
     margin-bottom: -16px;
   }
 
+  .hero-copy {
+    margin-top: -34px;
+  }
+
   h1 {
-    font-size: clamp(74px, 21vw, 98px);
+    font-size: clamp(78px, 22vw, 108px);
   }
 
   .hero-subtitle {
