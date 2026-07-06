@@ -8,10 +8,10 @@
 
   <title>Aura — Hi. I’m Aura.</title>
 
-  <link rel="icon" href="favicon.ico?v=6" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=6" />
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=6" />
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=6" />
+  <link rel="icon" href="favicon.ico?v=7" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=7" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=7" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=7" />
   <link rel="manifest" href="site.webmanifest" />
 
   <meta property="og:title" content="Aura — Hi. I’m Aura." />
@@ -37,6 +37,7 @@
     <nav class="nav" aria-label="Main navigation">
       <a href="#how-look">Vision</a>
       <a href="#moments">Moments</a>
+      <a href="#companion">Companion</a>
       <a href="#beta">Beta</a>
       <a href="privacy.html">Privacy</a>
     </nav>
@@ -70,22 +71,8 @@
         <h2>How do I look?</h2>
       </div>
 
-      <div class="iphone-moment reveal">
-        <div class="iphone-frame">
-          <div class="phone-camera"></div>
-
-          <div class="phone-photo">
-            <div class="phone-orb"></div>
-
-            <div class="floating-message user-message">
-              How do I look?
-            </div>
-
-            <div class="floating-message aura-message">
-              You look great. The green jacket really suits you — I’d go with the darker jeans.
-            </div>
-          </div>
-        </div>
+      <div class="feature-phone-wrap reveal">
+        <img class="feature-phone-img" src="assets/vision-outfit-phone.jpg" alt="Aura helping compare outfit choices on iPhone" />
       </div>
     </section>
 
@@ -95,40 +82,54 @@
       <p class="large-line muted">Just talk.</p>
     </section>
 
+    <section class="section companion-section reveal" id="companion">
+      <div class="companion-card">
+        <div class="companion-copy">
+          <p class="eyebrow">Aura Companion</p>
+          <h2>Sees, listens and understands.</h2>
+          <p>Talk naturally. Show Aura your world. Ask what you see, what to do next, or what something means.</p>
+          <a class="button primary" href="https://testflight.apple.com/join/fQhd4GSM" target="_blank" rel="noopener noreferrer">
+            Join Aura Beta
+          </a>
+        </div>
+        <img src="assets/companion-preview.png" alt="Aura companion preview" />
+      </div>
+    </section>
+
     <section class="section moments" id="moments">
       <div class="section-heading reveal">
         <p class="eyebrow">Real moments</p>
         <h2>Show Aura your world.</h2>
       </div>
 
-      <div class="moment-grid">
-        <article class="moment-card reveal">
-          <span>📍</span>
+      <div class="moment-grid image-grid">
+        <article class="moment-card asset-card reveal">
+          <img src="assets/vision-place-phone.jpg" alt="Aura identifying a beautiful place" />
           <h3>What is this place?</h3>
         </article>
 
-        <article class="moment-card reveal">
-          <span>🌿</span>
+        <article class="moment-card asset-card reveal">
+          <img src="assets/vision-plant-phone.jpg" alt="Aura helping diagnose a plant" />
           <h3>What’s wrong with my plant?</h3>
         </article>
 
-        <article class="moment-card reveal">
-          <span>🍳</span>
+        <article class="moment-card asset-card reveal">
+          <img src="assets/vision-cooking-phone.jpg" alt="Aura suggesting what to cook" />
           <h3>What can I cook?</h3>
         </article>
 
-        <article class="moment-card reveal">
-          <span>👟</span>
+        <article class="moment-card asset-card reveal">
+          <img src="assets/vision-outfit-phone.jpg" alt="Aura helping choose shoes" />
           <h3>Which shoes look better?</h3>
         </article>
 
-        <article class="moment-card reveal">
-          <span>📄</span>
+        <article class="moment-card asset-card reveal">
+          <img src="assets/vision-document-phone.jpg" alt="Aura explaining a document" />
           <h3>Can you explain this?</h3>
         </article>
 
-        <article class="moment-card reveal">
-          <span>🌅</span>
+        <article class="moment-card asset-card reveal">
+          <img src="assets/vision-beautiful-phone.jpg" alt="Aura appreciating a sunset" />
           <h3>Beautiful, isn’t it?</h3>
         </article>
       </div>
