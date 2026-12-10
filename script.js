@@ -1,27 +1,21 @@
 const DEMOS = {
   japanese: {
-    before: "assets/demo-japanese-before.jpg",
-    after: "assets/demo-japanese-after.jpg",
-    badge: "AFTER · AI-GENERATED INTERPRETATION",
-    caption: "Ordinary living room transformed into a warm Japanese architectural interior (AI-generated still concept)."
+    before: "assets/demo-japanese-before.jpg?v=20261210b",
+    after: "assets/demo-japanese-after.jpg?v=20261210b",
+    badge: "AFTER · AI CONCEPT",
+    caption: "Ordinary living room transformed into a warm Japanese architectural interior (perspective-matched AI-generated concept)."
   },
   future: {
-    before: "assets/demo-future-before.jpg",
-    after: "assets/demo-future-after.jpg",
-    badge: "AFTER · IMAGINED 2150 FUTURE",
-    caption: "Present-day environment reimagined as an imagined 2150 sustainable streetscape (AI-generated concept)."
+    before: "assets/demo-future-before.jpg?v=20261210b",
+    after: "assets/demo-future-after.jpg?v=20261210b",
+    badge: "AFTER · 2150 CONCEPT",
+    caption: "Present-day European street reimagined as an imagined 2150 sustainable streetscape (perspective-matched AI concept)."
   },
   history: {
-    before: "assets/demo-history-before.jpg",
-    after: "assets/demo-history-after.jpg",
-    badge: "AFTER · AI HISTORICAL RECONSTRUCTION",
-    caption: "Modern surroundings vs. AI-generated 1850 historical interpretation — clearly distinguished from verified photographs."
-  },
-  imaginative: {
-    before: "assets/demo-imaginative-before.jpg",
-    after: "assets/demo-imaginative-after.jpg",
-    badge: "AFTER · AI-GENERATED TRANSFORMATION",
-    caption: "Ordinary architecture transformed into an imaginative visual study (AI-generated still concept)."
+    before: "assets/demo-history-before.jpg?v=20261210b",
+    after: "assets/demo-history-after.jpg?v=20261210b",
+    badge: "AFTER · 1900 AI RECONSTRUCTION",
+    caption: "Modern street vs. AI-generated 1900 historical interpretation — clearly distinguished from verified photographs."
   }
 };
 
