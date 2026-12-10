@@ -100,14 +100,17 @@ nav a:hover { color: var(--platinum); }
 
 .hero-inner {
   max-width: 1120px;
+  width: 100%;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
   align-items: center;
   gap: 48px;
 }
 
 .hero-copy {
+  min-width: 0;
+  max-width: 100%;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -479,10 +482,12 @@ nav a:hover { color: var(--platinum); }
 /* SPLIT SECTION */
 .split-section {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   align-items: center;
   gap: 44px;
 }
+
+.split-copy { min-width: 0; }
 
 .split-copy h2 {
   font-size: clamp(1.7rem, 3.2vw, 2.5rem);
@@ -640,7 +645,12 @@ nav a:hover { color: var(--platinum); }
 }
 
 @media (max-width: 680px) {
+  .nav { padding: 12px 18px; }
   nav a:not(.nav-cta) { display: none; }
+  .hero { padding: 40px 18px 44px; }
+  .hero h1 { font-size: clamp(1.85rem, 8.2vw, 2.4rem); letter-spacing: 0.02em; }
+  .hero-actions { justify-content: center; width: 100%; }
+  .btn-primary, .btn-secondary { width: 100%; max-width: 300px; text-align: center; }
   .section { padding: 52px 18px; }
   .grid, .pricing-grid {
     grid-template-columns: 1fr;
