@@ -3,279 +3,153 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#05060a" />
-  <meta
-    name="description"
-    content="Meet Aura — the AI companion that can talk, see and understand. Available now on the App Store."
-  />
-
-  <title>Aura — Hi. I’m Aura.</title>
-
-  <link rel="icon" href="favicon.ico?v=8" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=8" />
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=8" />
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=8" />
-  <link rel="manifest" href="site.webmanifest" />
-
-  <meta property="og:title" content="Aura — Hi. I’m Aura." />
-  <meta
-    property="og:description"
-    content="The AI companion that sees, listens and understands. Available now on the App Store."
-  />
-  <meta property="og:image" content="assets/social-preview.png" />
+  <title>AURA — See Beyond Reality</title>
+  <meta name="description" content="AURA — Beyond Reality. One camera. Infinite realities. Experience the world as it is, imagine what it could become, and discover what once was." />
+  <meta name="theme-color" content="#080A0F" />
+  <meta property="og:title" content="AURA — See Beyond Reality" />
+  <meta property="og:description" content="One camera. Infinite realities. Experience the world as it is, imagine what it could become, and discover what once was." />
   <meta property="og:type" content="website" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+  <meta property="og:url" content="https://auraworld.app/" />
+  <meta property="og:image" content="https://auraworld.app/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AURA — See Beyond Reality" />
+  <meta name="twitter:description" content="One camera. Infinite realities." />
+  <meta name="twitter:image" content="https://auraworld.app/assets/og-image.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/aura-symbol.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" />
+  <link rel="apple-touch-icon" href="assets/aura-portal-1024.png" />
   <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
-  <div class="noise" aria-hidden="true"></div>
-
-  <header class="site-header" id="siteHeader">
-    <a class="brand" href="index.html" aria-label="Aura home">
-      <img src="assets/favicon-32x32.png" alt="" />
-      <span>Aura</span>
+  <header class="nav" role="banner">
+    <a class="brand" href="index.html" aria-label="AURA Home">
+      <img src="assets/aura-symbol.svg" alt="" width="28" height="28" />
+      <span>AURA</span>
     </a>
-
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#how-look">Vision</a>
-      <a href="#moments">Moments</a>
-      <a href="#companion">Companion</a>
-      <a href="#download">Download</a>
+    <nav aria-label="Primary">
+      <a href="#pillars">Layers</a>
+      <a href="#demos">Reality Slider</a>
+      <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
+      <a class="nav-cta" href="https://apps.apple.com/app/auraworld/id6785294588" target="_blank" rel="noopener">Download</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero section" id="meet">
-      <div class="orb-stage hero-orb-stage" aria-label="Living Aura orb">
-        <div class="living-orb" id="auraOrb">
-          <img src="assets/aura-orb-transparent.png" alt="Aura orb" />
-          <span class="orb-aura"></span>
-          <span class="orb-breath"></span>
-        </div>
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="portal-stage" aria-hidden="true">
+        <div class="singularity-ring"></div>
+        <div class="singularity-refract"></div>
+        <div class="singularity-core"></div>
       </div>
 
-      <div class="hero-copy">
-        <h1>Hi.<br>I’m Aura.</h1>
-        <p class="hero-subtitle">Let’s explore the world together.</p>
-      </div>
+      <p class="eyebrow">AURA — BEYOND REALITY</p>
+      <h1 id="hero-title">SEE BEYOND REALITY</h1>
+      <p class="slogan">One camera. Infinite realities.</p>
+      <p class="lead">
+        Experience the world as it is, imagine what it could become, and discover what once was.
+      </p>
 
       <div class="hero-actions">
-        <a
-          class="button primary"
-          href="https://apps.apple.com/app/auraworld/id6785294588"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Download Aura on the App Store"
-        >
+        <a class="btn-primary" href="https://apps.apple.com/app/auraworld/id6785294588" target="_blank" rel="noopener">
           Download on the App Store
         </a>
+        <a class="btn-secondary" href="#demos">Explore Reality Slider</a>
       </div>
+      <p class="release-note">Available now on iPhone · AURA 2.0 spatial layers coming soon</p>
     </section>
 
-    <section class="section how-look" id="how-look">
-      <div class="section-heading reveal">
-        <p class="eyebrow">First moment</p>
-        <h2>How do I look?</h2>
+    <!-- SIX CORE LAYERS -->
+    <section id="pillars" class="section" aria-labelledby="pillars-title">
+      <div class="section-head">
+        <p class="eyebrow">THE ARCHITECTURE OF PERCEPTION</p>
+        <h2 id="pillars-title">Reality is only the beginning.</h2>
       </div>
 
-      <div class="feature-phone-wrap reveal">
-        <img
-          class="feature-phone-img"
-          src="assets/vision-outfit-phone.jpg"
-          alt="Aura helping compare outfit choices on iPhone"
-        />
-      </div>
-    </section>
-
-    <section class="section feeling reveal">
-      <p class="large-line">No prompts.</p>
-      <p class="large-line">No typing.</p>
-      <p class="large-line muted">Just talk.</p>
-    </section>
-
-    <section class="section moments" id="moments">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Real moments</p>
-        <h2>Show Aura your world.</h2>
-      </div>
-
-      <div class="moment-grid image-grid">
-        <article class="moment-card asset-card place-card reveal">
-          <img
-            src="assets/vision-place-phone.jpg"
-            alt="Aura identifying a beautiful place"
-          />
-
-          <div class="card-copy">
-            <span class="card-kicker">Vision</span>
-            <h3>What is this place?</h3>
-            <p>
-              Moraine Lake in Banff National Park. Turquoise water,
-              mountain views, unforgettable.
-            </p>
-          </div>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">AVAILABLE NOW · ENHANCED IN 2.0</span>
+          <h3>CAMERA</h3>
+          <p>Capture reality in stunning detail. Instant native photography and video with zero AI required.</p>
         </article>
 
-        <article class="moment-card asset-card reveal">
-          <img
-            src="assets/vision-plant-phone.jpg"
-            alt="Aura helping diagnose a plant"
-          />
-
-          <div class="card-copy">
-            <span class="card-kicker">Care</span>
-            <h3>What’s wrong with my plant?</h3>
-            <p>
-              It looks overwatered. Let it dry out and adjust the watering.
-            </p>
-          </div>
+        <article class="card">
+          <span class="tag">AVAILABLE NOW · ENHANCED IN 2.0</span>
+          <h3>UNDERSTAND</h3>
+          <p>Point your camera at the world and discover what it means—on-device object, text, and visual intelligence.</p>
         </article>
 
-        <article class="moment-card asset-card reveal">
-          <img
-            src="assets/vision-cooking-phone.jpg"
-            alt="Aura suggesting what to cook"
-          />
-
-          <div class="card-copy">
-            <span class="card-kicker">Kitchen</span>
-            <h3>What can I cook?</h3>
-            <p>
-              Creamy garlic parmesan pasta. Quick, easy, and perfect
-              with what you have.
-            </p>
-          </div>
+        <article class="card">
+          <span class="tag">AURA 2.0 PREVIEW</span>
+          <h3>REIMAGINE</h3>
+          <p>Transform ordinary surroundings into extraordinary possibilities with perspective-preserving AI edits.</p>
         </article>
 
-        <article class="moment-card asset-card reveal">
-          <img
-            src="assets/vision-outfit-phone.jpg"
-            alt="Aura helping choose shoes"
-          />
-
-          <div class="card-copy">
-            <span class="card-kicker">Style</span>
-            <h3>Which shoes look better?</h3>
-            <p>
-              The white sneakers go better. Clean, balanced, and effortless.
-            </p>
-          </div>
+        <article class="card">
+          <span class="tag">AURA 2.0 PREVIEW</span>
+          <h3>TIME TRAVEL</h3>
+          <p>Explore the past and imagine the future. AI-generated historical and future interpretations clearly distinguished from verified facts.</p>
         </article>
 
-        <article class="moment-card asset-card document-card reveal">
-          <img
-            src="assets/vision-document-phone.jpg"
-            alt="Aura explaining a document"
-          />
-
-          <div class="card-copy">
-            <span class="card-kicker">Explain</span>
-            <h3>Can you explain this?</h3>
-            <p>
-              Aura reads the page and gives you the key points in plain language.
-            </p>
-          </div>
+        <article class="card">
+          <span class="tag">AVAILABLE NOW</span>
+          <h3>AURA VOICE</h3>
+          <p>Talk naturally to an intelligence that can see what you see, with real-time barge-in and multilingual fluency.</p>
         </article>
 
-        <article class="moment-card asset-card beautiful-card reveal">
-          <img
-            src="assets/vision-beautiful-phone.jpg"
-            alt="Aura appreciating a sunset"
-          />
-
-          <div class="card-copy">
-            <span class="card-kicker">Presence</span>
-            <h3>Beautiful, isn’t it?</h3>
-            <p>
-              Absolutely. Nature never stops amazing us.
-            </p>
-          </div>
+        <article class="card">
+          <span class="tag">AURA 2.0 PREVIEW</span>
+          <h3>REMEMBER</h3>
+          <p>Keep the discoveries, places, and moments that matter in a local-first, encrypted, user-controlled visual memory.</p>
         </article>
       </div>
     </section>
 
-    <section class="section companion-section reveal" id="companion">
-      <div class="companion-card">
-        <div class="companion-copy">
-          <p class="eyebrow">Aura Companion</p>
+    <!-- INTERACTIVE BEFORE / AFTER REALITY SLIDER -->
+    <section id="demos" class="section" aria-labelledby="demos-title">
+      <div class="section-head">
+        <p class="eyebrow">INTERACTIVE DEMONSTRATION</p>
+        <h2 id="demos-title">The Reality Slider</h2>
+        <p class="section-sub">Drag across to compare present reality with AI-generated transformations. All transformations are clearly labeled AI interpretations.</p>
+      </div>
 
-          <h2>Sees, listens and understands.</h2>
+      <div class="demo-tabs" role="tablist" aria-label="Reality Slider Demonstrations">
+        <button class="tab active" role="tab" aria-selected="true" data-demo="japanese">Japanese Interior</button>
+        <button class="tab" role="tab" aria-selected="false" data-demo="future">2150 Future</button>
+        <button class="tab" role="tab" aria-selected="false" data-demo="history">1850 Reconstruction</button>
+        <button class="tab" role="tab" aria-selected="false" data-demo="imaginative">Imaginative Architecture</button>
+      </div>
 
-          <p>
-            Talk naturally. Show Aura your world. Ask what you see,
-            what to do next, or what something means.
-          </p>
-
-          <div class="companion-points">
-            <span>Talk naturally</span>
-            <span>See the world</span>
-            <span>Understand you</span>
-            <span>Remember what matters</span>
+      <div class="compare-shell">
+        <div class="compare-stage" id="compareStage">
+          <img id="beforeImg" src="assets/demo-japanese-before.jpg" alt="Original scene before transformation" />
+          <div class="after-layer" id="afterLayer">
+            <img id="afterImg" src="assets/demo-japanese-after.jpg" alt="AI-generated transformation preview" />
           </div>
-
-          <a
-            class="button primary"
-            href="https://apps.apple.com/app/auraworld/id6785294588"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Get Aura on the App Store"
-          >
-            Get Aura on the App Store
-          </a>
+          <div class="divider-line" id="dividerLine">
+            <div class="divider-handle" aria-hidden="true">↔</div>
+          </div>
+          <span class="badge-left">BEFORE · REALITY</span>
+          <span class="badge-right" id="afterBadge">AFTER · AI-GENERATED INTERPRETATION</span>
         </div>
-
-        <div class="companion-visual">
-          <img
-            src="assets/companion-preview.png"
-            alt="Aura companion preview"
-          />
-        </div>
+        <input id="compareRange" class="sr-range" type="range" min="5" max="95" value="50" aria-label="Before and After comparison slider" />
+        <p class="demo-caption" id="demoCaption">Ordinary living room transformed into a warm Japanese architectural interior (AI-generated still concept).</p>
       </div>
-    </section>
-
-    <section class="section final-cta reveal" id="download">
-      <div class="mini-orb big alive"></div>
-
-      <h2>
-        Meet the AI that sees,<br>
-        listens and understands.
-      </h2>
-
-      <p>Aura is available now on the App Store.</p>
-
-      <a
-        class="button primary"
-        href="https://apps.apple.com/app/auraworld/id6785294588"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Download Aura on the App Store"
-      >
-        Download on the App Store
-      </a>
     </section>
   </main>
 
-  <footer>
-    <span>© 2026 Aura World</span>
-    <a href="privacy.html">Privacy</a>
-    <a href="terms.html">Terms</a>
-    <a href="support.html">Support</a>
-
-    <a
-      href="https://apps.apple.com/app/auraworld/id6785294588"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      App Store
-    </a>
+  <footer class="footer" role="contentinfo">
+    <div class="footer-brand">
+      <img src="assets/aura-logo-horizontal.svg" alt="AURA" height="26" />
+      <p>© 2026 Bamboos s.r.o. All rights reserved.</p>
+    </div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="support.html">Support</a>
+      <a href="mailto:hello@auraworld.app">hello@auraworld.app</a>
+    </div>
   </footer>
 
   <script src="script.js"></script>
