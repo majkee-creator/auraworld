@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy — AURA</title>
   <link rel="icon" type="image/svg+xml" href="assets/aura-symbol.svg" />
-  <link rel="stylesheet" href="style.css?v=20261210b" />
+  <link rel="stylesheet" href="style.css?v=20261211" />
 </head>
 <body>
   <header class="nav">
@@ -20,22 +20,25 @@
   <main class="legal-main">
     <p class="eyebrow">PRIVACY BY DESIGN</p>
     <h1>Privacy Policy</h1>
-    <p>Operated by Bamboos s.r.o. Effective December 10, 2026.</p>
+    <p>Operated by Bamboos s.r.o. Applies to AURA on iOS, iPadOS, and Android. Effective December 11, 2026.</p>
 
     <h2>1. Camera &amp; Photography</h2>
-    <p>Ordinary photography and video recording operate locally on your device and save directly to your Photos library when authorized. AURA never records in the background or silently uploads your photo library.</p>
+    <p>Ordinary photography and video recording operate locally on your device and save directly to your Photos or Android MediaStore gallery when authorized. AURA never records in the background or silently uploads your media library.</p>
 
     <h2>2. Visual Intelligence &amp; Image Transformations</h2>
-    <p>Basic object, text, and barcode recognition runs on-device using Apple Vision. When you explicitly request cloud visual analysis, Reimagine transformations, or Time Travel reconstructions, only the selected compressed frame and prompt are transmitted over encrypted HTTPS to our backend and AI providers to fulfill your request.</p>
+    <p>Basic object, text, and barcode recognition runs on-device using Apple Vision on iOS and Google ML Kit on Android. When you explicitly request cloud visual analysis, Reimagine transformations, or Time Travel reconstructions, only the selected compressed frame and prompt are transmitted over encrypted HTTPS to our backend and AI providers to fulfill your request.</p>
 
     <h2>3. Real-Time Voice</h2>
-    <p>Microphone audio is captured only while an active voice session is open and clearly indicated in the interface. Voice sessions are authenticated using cryptographic device keys stored in your iOS Keychain.</p>
+    <p>Microphone audio is captured only while an active voice session is open and clearly indicated in the interface. Voice and API sessions are authenticated using cryptographic ECDSA P-256 device keys stored in iOS Keychain or Android Keystore.</p>
 
     <h2>4. Local-First Memory (My World)</h2>
-    <p>Saved discoveries, notes, and transformations are stored locally on your device using iOS file protection encryption and optional Face ID lock. You can inspect, edit, export, or permanently delete all memories at any time inside the app.</p>
+    <p>Saved discoveries, notes, and transformations are stored locally on your device using platform file protection encryption (with cloud backup disabled on Android) and optional Face ID or Android BiometricPrompt lock. You can inspect, export as JSON, or permanently delete all memories at any time inside the app.</p>
 
-    <h2>5. Contact</h2>
-    <p>For privacy inquiries or data requests, email <a href="mailto:privacy@auraworld.app" style="color:var(--cyan);">privacy@auraworld.app</a>.</p>
+    <h2>5. Purchases &amp; Billing</h2>
+    <p>Subscriptions and Aura Credit packs are processed securely by Apple App Store (StoreKit 2) or Google Play Billing and verified server-side without collecting unnecessary personal information.</p>
+
+    <h2>6. Contact &amp; Data Deletion</h2>
+    <p>For privacy inquiries or account/data deletion requests, email <a href="mailto:privacy@auraworld.app" style="color:var(--cyan);">privacy@auraworld.app</a>.</p>
   </main>
 
   <footer class="footer">
