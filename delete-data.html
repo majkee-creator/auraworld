@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Deletion Request — AURA: AI Reality Camera</title>
+  <meta name="description" content="Request deletion of your AURA: AI Reality Camera data operated by Bamboos s.r.o." />
+  <meta name="theme-color" content="#080A0F" />
+  <link rel="icon" type="image/svg+xml" href="assets/aura-symbol.svg" />
+  <link rel="stylesheet" href="style.css?v=20261211" />
+  <style>
+    .del-card {
+      margin-top: 20px;
+      padding: 24px;
+      border-radius: 20px;
+      background: rgba(16, 20, 30, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .del-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .del-field label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #F4F5F7;
+    }
+    .del-field input,
+    .del-field select,
+    .del-field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: #080A0F;
+      color: #F4F5F7;
+      font-size: 14px;
+      font-family: inherit;
+    }
+    .del-status {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      line-height: 1.45;
+      display: none;
+    }
+    .del-status.ok {
+      display: block;
+      background: rgba(85, 230, 255, 0.12);
+      border: 1px solid rgba(85, 230, 255, 0.45);
+      color: #F4F5F7;
+    }
+    .del-status.err {
+      display: block;
+      background: rgba(255, 59, 48, 0.14);
+      border: 1px solid rgba(255, 59, 48, 0.45);
+      color: #F4F5F7;
+    }
+  </style>
+</head>
+<body>
+  <header class="nav" role="banner">
+    <a class="brand" href="index.html" aria-label="AURA Home">
+      <img src="assets/aura-symbol.svg" alt="" width="28" height="28" />
+      <span>AURA</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <main class="legal-main">
+    <p class="eyebrow">DATA DELETION · GOOGLE PLAY &amp; GDPR</p>
+    <h1>Request Data Deletion</h1>
+    <p>
+      <strong>AURA: AI Reality Camera</strong> is developed and operated by <strong>Bamboos s.r.o.</strong>
+      AURA uses a privacy-first, device-based cryptographic identity (ECDSA P-256 stored in Android Keystore or iOS Keychain) rather than traditional usernames or passwords.
+    </p>
+
+    <h2>1. How to Delete Local App Data Immediately</h2>
+    <p>
+      Your saved <strong>My World</strong> memories, photos, and transformations are stored locally on your device. You can delete them immediately at any time by opening <strong>AURA → Settings → Delete All Local Memories</strong>, or by uninstalling the app from your device (which also removes your local Keystore/Keychain device identity).
+    </p>
+
+    <h2>2. Request Server-Side Cloud Data Deletion</h2>
+    <p>
+      Use the form below to submit a deletion request for server-side records associated with your device identity, or contact <a href="mailto:privacy@auraworld.app" style="color:var(--cyan);">privacy@auraworld.app</a>. If you include your Device UUID, eligible server-side records are deleted immediately upon submission.
+    </p>
+
+    <section class="del-card" aria-labelledby="del-form-title">
+      <h2 id="del-form-title" style="margin-top:0;">Submit Deletion Request</h2>
+      <form id="deletionForm">
+        <div class="del-field">
+          <label for="contactEmail">Contact Email (for confirmation)</label>
+          <input id="contactEmail" name="contactEmail" type="email" required placeholder="you@example.com" />
+        </div>
+        <div class="del-field">
+          <label for="platform">Platform</label>
+          <select id="platform" name="platform">
+            <option value="android">Android (Google Play)</option>
+            <option value="ios">iOS / iPadOS (App Store)</option>
+            <option value="both">Both Android &amp; iOS</option>
+          </select>
+        </div>
+        <div class="del-field">
+          <label for="deviceId">Device UUID (Optional — if known)</label>
+          <input id="deviceId" name="deviceId" type="text" placeholder="e.g. 550e8400-e29b-41d4-a716-446655440000" />
+        </div>
+        <div class="del-field">
+          <label for="scope">Deletion Scope</label>
+          <select id="scope" name="scope">
+            <option value="all">All cloud usage logs, voice sessions &amp; device quota records</option>
+            <option value="cloud_usage">Cloud AI usage &amp; voice session telemetry only</option>
+          </select>
+        </div>
+        <div class="del-field">
+          <label for="notes">Additional Details (Optional)</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Optional Google Play order ID or additional context"></textarea>
+        </div>
+        <button id="submitBtn" class="btn-primary" type="submit">Submit Data Deletion Request</button>
+        <div id="delStatus" class="del-status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <h2>3. Data Deleted vs. Data Retained</h2>
+    <p><strong>Deleted upon request (immediately when Device UUID is provided, or within 30 days via email verification):</strong></p>
+    <ul>
+      <li>Per-request cloud AI usage logs (<code>aura_v2_usage_log</code>)</li>
+      <li>Real-time voice session metadata (<code>aura_v2_voice_sessions</code>)</li>
+      <li>Request idempotency cache (<code>aura_v2_idempotency</code>)</li>
+      <li>Active cloud credit quota counters associated with your device identity (<code>aura_v2_user_quotas</code>)</li>
+    </ul>
+
+    <p style="margin-top:16px;"><strong>Retained for statutory, fraud-prevention, and compliance obligations:</strong></p>
+    <ul>
+      <li><strong>Purchase &amp; Transaction Audit Records:</strong> Google Play and Apple StoreKit purchase verification records (transaction IDs, product IDs, and entitlement status) are retained for up to <strong>10 years</strong> as required by Slovak/EU accounting and tax law (Act No. 431/2002 Coll.) and payment dispute resolution.</li>
+      <li><strong>Anonymous Aggregated Capacity Totals:</strong> Non-identifying daily and monthly global service spend totals are retained for <strong>12 months</strong>.</li>
+      <li><strong>Deletion Request Audit Log:</strong> Confirmation of your deletion request is retained for <strong>3 years</strong> to demonstrate regulatory compliance.</li>
+    </ul>
+
+    <h2>4. Support &amp; Privacy Contact</h2>
+    <p>
+      Privacy Officer (Bamboos s.r.o.): <a href="mailto:privacy@auraworld.app" style="color:var(--cyan);">privacy@auraworld.app</a><br />
+      General Support: <a href="mailto:support@auraworld.app" style="color:var(--cyan);">support@auraworld.app</a><br />
+      Review our <a href="privacy.html" style="color:var(--cyan);">Privacy Policy</a> and <a href="terms.html" style="color:var(--cyan);">Terms of Service</a>.
+    </p>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer-brand"><p>© 2026 Bamboos s.r.o.</p></div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const form = document.getElementById("deletionForm");
+      const statusBox = document.getElementById("delStatus");
+      const submitBtn = document.getElementById("submitBtn");
+      const endpoint = "https://svldxoqavbfmnkhoeumb.functions.supabase.co/aura-vision-v2";
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        statusBox.className = "del-status";
+        statusBox.textContent = "";
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Submitting...";
+
+        const payload = {
+          mode: "request_data_deletion",
+          contactEmail: document.getElementById("contactEmail").value.trim(),
+          platform: document.getElementById("platform").value,
+          deviceId: document.getElementById("deviceId").value.trim(),
+          scope: document.getElementById("scope").value,
+          notes: document.getElementById("notes").value.trim()
+        };
+
+        try {
+          const res = await fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+          const data = await res.json();
+          if (!res.ok || !data.ok) {
+            throw new Error(data.error || "Unable to submit request.");
+          }
+          statusBox.className = "del-status ok";
+          statusBox.innerHTML =
+            "<strong>Deletion request confirmed.</strong><br/>" +
+            "Ticket ID: <code>" + data.ticket_id + "</code><br/>" +
+            "Status: <strong>" + data.status + "</strong>. " +
+            (data.status === "completed"
+              ? "Associated cloud usage, voice session, and quota records for your Device UUID have been deleted."
+              : "Our privacy team will verify and complete your request within 30 days, or email privacy@auraworld.app with your ticket ID.");
+          form.reset();
+        } catch (err) {
+          statusBox.className = "del-status err";
+          statusBox.innerHTML =
+            "<strong>Could not reach the automated endpoint:</strong> " + err.message +
+            "<br/>Please send your request directly to <a href=\"mailto:privacy@auraworld.app?subject=AURA%20Data%20Deletion%20Request\" style=\"color:#55E6FF;\">privacy@auraworld.app</a>.";
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Submit Data Deletion Request";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
