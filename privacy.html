@@ -28,8 +28,8 @@
     <h2>2. Visual Intelligence &amp; Image Transformations</h2>
     <p>Basic object, text, and barcode recognition runs on-device using Apple Vision on iOS and Google ML Kit on Android. When you explicitly request cloud visual analysis, Reimagine transformations, or Time Travel reconstructions, only the selected compressed frame and prompt are transmitted over encrypted HTTPS to our backend and AI providers to fulfill your request.</p>
 
-    <h2>3. Real-Time Voice</h2>
-    <p>Microphone audio is captured only while an active voice session is open and clearly indicated in the interface. Voice and API sessions are authenticated using cryptographic ECDSA P-256 device keys stored in iOS Keychain or Android Keystore.</p>
+    <h2>3. AURA Live Real-Time Video &amp; Voice</h2>
+    <p>When you explicitly start an AURA Live call, your microphone audio and (if you choose video) camera feed are transmitted over encrypted WebRTC to Nuance Labs exclusively to power the real-time conversation. Audio/video streams are processed live and not persisted as My World memories. Optional personalization (preferred name, interests, remembered preferences) is disabled by default and only shared if you opt in under Settings, where you can also enable Private Conversation Mode or delete all personalization data anytime.</p>
 
     <h2>4. Local-First Memory (My World)</h2>
     <p>Saved discoveries, notes, and transformations are stored locally on your device using platform file protection encryption (with cloud backup disabled on Android) and optional Face ID or Android BiometricPrompt lock. You can inspect, export as JSON, or permanently delete all memories at any time inside the app.</p>
