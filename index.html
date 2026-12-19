@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AURA 3.0 — See Beyond Reality | Live AI Video Companion</title>
-  <meta name="description" content="AURA — Beyond Reality. Meet AURA Live, a real-time AI video companion that sees your world through your camera, explores Time Travel, reimagines spaces, and preserves Living Memories." />
-  <meta name="theme-color" content="#080A0F" />
-  <meta property="og:title" content="AURA — See Beyond Reality" />
-  <meta property="og:description" content="One camera. Infinite realities. Experience the world as it is, imagine what it could become, and discover what once was." />
+  <title>AURA — AI has a face now.</title>
+  <meta name="description" content="Meet AURA. A new way to experience artificial intelligence. Understand your world, reimagine spaces, travel through time, and preserve Living Memories — with AURA Live coming soon." />
+  <meta name="theme-color" content="#04060A" />
+  <meta property="og:title" content="AURA — AI has a face now." />
+  <meta property="og:description" content="Meet AURA. A new way to experience artificial intelligence. Available on iOS, iPadOS &amp; Android." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://auraworld.app/" />
-  <meta property="og:image" content="https://auraworld.app/assets/og-image.png?v=20261210b" />
+  <meta property="og:image" content="https://auraworld.app/assets/og-image.png?v=20261219a" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="AURA — See Beyond Reality" />
-  <meta name="twitter:description" content="One camera. Infinite realities." />
-  <meta name="twitter:image" content="https://auraworld.app/assets/og-image.png?v=20261210b" />
+  <meta name="twitter:title" content="AURA — AI has a face now." />
+  <meta name="twitter:description" content="Meet AURA. A new way to experience artificial intelligence." />
+  <meta name="twitter:image" content="https://auraworld.app/assets/og-image.png?v=20261219a" />
   <link rel="icon" type="image/svg+xml" href="assets/aura-symbol.svg?v=20261210b" />
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png?v=20261210b" />
   <link rel="apple-touch-icon" href="assets/aura-portal-1024.png?v=20261210b" />
-  <link rel="stylesheet" href="style.css?v=20261210c" />
+  <link rel="stylesheet" href="style.css?v=20261219a" />
 </head>
 <body>
   <header class="nav" role="banner">
@@ -26,68 +26,177 @@
       <img src="assets/aura-symbol.svg?v=20261210b" alt="" width="28" height="28" />
       <span>AURA</span>
     </a>
-    <nav aria-label="Primary">
+    <nav id="primaryNav" aria-label="Primary">
+      <a href="#film">Film</a>
       <a href="#live">AURA Live</a>
-      <a href="#demos">Reality Slider</a>
-      <a href="#layers">Layers</a>
+      <a href="#understand">Understand</a>
+      <a href="#demos">Reimagine</a>
+      <a href="#timetravel">Time Travel</a>
+      <a href="#memories">Memories</a>
       <a href="#membership">Membership</a>
       <a href="support.html">Support</a>
-      <a class="nav-cta" href="https://apps.apple.com/app/auraworld/id6785294588" target="_blank" rel="noopener">Download</a>
+      <a class="nav-cta" href="#download">Download</a>
     </nav>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">
+      <span></span><span></span>
+    </button>
   </header>
 
   <main>
     <!-- HERO -->
     <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-inner">
-        <div class="hero-copy">
-          <div class="portal-stage" aria-hidden="true">
-            <div class="singularity-ring"></div>
-            <div class="singularity-refract"></div>
-            <div class="singularity-core"></div>
+        <div class="hero-copy reveal">
+          <div class="eyebrow-row">
+            <span class="pill-badge">AURA 3.0</span>
+            <span class="pill-status">AURA Live · Coming Soon</span>
           </div>
 
-          <p class="eyebrow">AURA 3.0 — INTRODUCING AURA LIVE</p>
-          <h1 id="hero-title">SEE BEYOND REALITY</h1>
-          <p class="slogan">One camera. Infinite realities.</p>
-          <p class="lead">
-            Call AURA face-to-face in real time, show her your world through your camera, reimagine spaces, travel through time, and preserve Living Memories in a private visual diary.
-          </p>
+          <h1 id="hero-title">AI has a face now.</h1>
+          <p class="hero-subtitle">Meet AURA. A new way to experience artificial intelligence.</p>
 
-          <div class="hero-actions">
-            <a class="btn-primary" href="https://apps.apple.com/app/auraworld/id6785294588" target="_blank" rel="noopener">
-              Download on the App Store
+          <div class="store-actions" id="download">
+            <a class="store-btn store-btn-primary" href="https://apps.apple.com/app/auraworld/id6785294588" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg>
+              <span>
+                <small>Download on the</small>
+                <strong>App Store</strong>
+              </span>
             </a>
-            <a class="btn-secondary" href="https://play.google.com/store/apps/details?id=com.bamboos.aura" target="_blank" rel="noopener">
-              Google Play · AURA 3.0
+            <a class="store-btn store-btn-secondary" href="https://play.google.com/store/apps/details?id=com.bamboos.aura" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" width="19" height="19"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.33V3.144c0-.517.224-.995.61-1.33zm1.42-.916l11.27 6.49-2.81 2.81-8.46-9.3zm12.48 7.187l2.97 1.71c.97.56.97 1.96 0 2.52l-2.97 1.71-3.1-3.1 3.1-2.84zM5.03 23.102l8.46-9.3 2.81 2.81-11.27 6.49z"/></svg>
+              <span>
+                <small>Get it on</small>
+                <strong>Google Play</strong>
+              </span>
             </a>
           </div>
-          <p class="release-note">Available for iOS, iPadOS &amp; Android · AURA Live (English) rolling out in AURA 3.0</p>
+          <p class="release-note">Understand, Reimagine, Time Travel &amp; My World are available now on iPhone, iPad &amp; Android. AURA Live video calling is coming soon.</p>
         </div>
 
-        <div class="hero-device" aria-hidden="true">
-          <div class="iphone-frame">
-            <img src="assets/mira-live.jpg?v=20261218a" alt="AURA Live real-time AI video companion on iPhone" loading="eager" style="object-position:center 18%;" />
+        <div class="hero-devices reveal">
+          <div class="device-ipad-pro hero-ipad" aria-label="AURA running on iPad Pro">
+            <div class="device-bezel-ipad">
+              <div class="ipad-camera" aria-hidden="true"></div>
+              <div class="device-screen-ipad">
+                <img src="assets/screens/ipad-02.jpg?v=20261219a" alt="AURA showing a real-world plaza through the iPad Pro camera" loading="eager" />
+              </div>
+            </div>
+          </div>
+
+          <div class="device-iphone-17 hero-iphone" aria-label="AURA Live interface preview on iPhone 17 Pro Max">
+            <div class="device-bezel-iphone">
+              <div class="dynamic-island" aria-hidden="true"></div>
+              <div class="device-screen-iphone">
+                <img src="assets/screens/iphone-01.jpg?v=20261219a" alt="AURA Live face-to-face AI video conversation preview on iPhone 17 Pro Max" loading="eager" />
+              </div>
+            </div>
+            <div class="floating-chip">
+              <span class="chip-dot"></span>
+              <span>AURA Live · Coming Soon</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- INTERACTIVE BEFORE / AFTER REALITY SLIDER -->
-    <section id="demos" class="section" aria-labelledby="demos-title">
-      <div class="section-head">
-        <p class="eyebrow">INTERACTIVE DEMONSTRATION</p>
-        <h2 id="demos-title">The Reality Slider</h2>
-        <p class="section-sub">Drag directly across the frame to compare present reality with perspective-matched AI transformations. Every transformation is clearly labeled as an AI interpretation.</p>
+    <!-- PRODUCT FILM -->
+    <section id="film" class="section film-section" aria-labelledby="film-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">IN MOTION</p>
+        <h2 id="film-title">One camera. Infinite realities.</h2>
+      </div>
+      <div class="film-frame reveal">
+        <video autoplay muted loop playsinline preload="metadata" poster="assets/aura-showcase-poster.jpg?v=20261219a" aria-label="AURA product film demonstrating Understand, Reimagine, and Time Travel">
+          <source src="assets/aura-showcase.mp4?v=20261219a" type="video/mp4" />
+        </video>
+        <div class="film-caption">
+          <span>Understand</span>
+          <span>Reimagine</span>
+          <span>Time Travel</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. NATURAL FACE-TO-FACE AI CONVERSATIONS -->
+    <section id="live" class="section experience-section" aria-labelledby="live-title">
+      <div class="experience-grid">
+        <div class="experience-copy reveal">
+          <div class="status-row">
+            <p class="eyebrow">AURA LIVE</p>
+            <span class="badge-soon">Coming Soon</span>
+          </div>
+          <h2 id="live-title">Natural face-to-face AI conversations.</h2>
+          <p class="section-sub left">
+            Call AURA like a friend. Switch seamlessly between your front and rear cameras to explore architecture, interiors, and everyday moments together in real time.
+          </p>
+          <p class="availability-note">
+            AURA Live (English) is built into AURA 3.0 and is currently awaiting live Nuance API activation.
+          </p>
+        </div>
+
+        <div class="experience-visual reveal">
+          <div class="editorial-frame">
+            <img src="assets/lifestyle-aura-live.jpg?v=20261219a" alt="Woman having a natural face-to-face video conversation with AURA at a sunlit outdoor cafe" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. UNDERSTANDING THE WORLD -->
+    <section id="understand" class="section experience-section" aria-labelledby="understand-title">
+      <div class="experience-grid reverse">
+        <div class="experience-copy reveal">
+          <div class="status-row">
+            <p class="eyebrow">UNDERSTAND</p>
+            <span class="badge-live">Available Now</span>
+          </div>
+          <h2 id="understand-title">Understanding the world through your camera.</h2>
+          <p class="section-sub left">
+            Point at landmarks, menus, plants, or design details for instant on-device recognition and grounded cloud visual intelligence.
+          </p>
+        </div>
+
+        <div class="experience-visual dual-devices reveal">
+          <div class="device-iphone-17 showcase-phone">
+            <div class="device-bezel-iphone">
+              <div class="dynamic-island" aria-hidden="true"></div>
+              <div class="device-screen-iphone">
+                <img src="assets/screens/iphone-03.jpg?v=20261219a" alt="AURA Understand identifying Amalfi coastal architecture on iPhone 17 Pro Max" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <div class="device-iphone-17 showcase-phone offset-phone">
+            <div class="device-bezel-iphone">
+              <div class="dynamic-island" aria-hidden="true"></div>
+              <div class="device-screen-iphone">
+                <img src="assets/screens/iphone-02.jpg?v=20261219a" alt="AURA rear camera view showing real-world plaza" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. REIMAGINE REALITY WITH AI (INTERACTIVE SLIDER + LIFESTYLE) -->
+    <section id="demos" class="section experience-section" aria-labelledby="demos-title">
+      <div class="section-head reveal">
+        <div class="status-row center">
+          <p class="eyebrow">REIMAGINE</p>
+          <span class="badge-live">Available Now</span>
+        </div>
+        <h2 id="demos-title">Reimagine reality with AI.</h2>
+        <p class="section-sub">Drag across the frame to compare reality with perspective-matched AI architectural and spatial concepts.</p>
       </div>
 
-      <div class="demo-tabs" role="tablist" aria-label="Reality Slider Demonstrations">
-        <button class="tab active" role="tab" aria-selected="true" data-demo="japanese">Reimagine · Japanese Zen</button>
-        <button class="tab" role="tab" aria-selected="false" data-demo="future">Reimagine · 2150 Future</button>
-        <button class="tab" role="tab" aria-selected="false" data-demo="history">Time Travel · 1900</button>
+      <div class="demo-tabs reveal" role="tablist" aria-label="Reality Slider Demonstrations">
+        <button class="tab active" role="tab" aria-selected="true" data-demo="japanese">Japanese Sanctuary</button>
+        <button class="tab" role="tab" aria-selected="false" data-demo="future">2150 Streetscape</button>
+        <button class="tab" role="tab" aria-selected="false" data-demo="history">1900 Time Travel</button>
       </div>
 
-      <div class="compare-shell">
+      <div class="compare-shell reveal">
         <div class="compare-stage" id="compareStage" role="group" aria-label="Interactive before and after image comparison">
           <img id="beforeImg" src="assets/demo-japanese-before.jpg?v=20261210b" alt="Original scene before transformation" />
           <div class="after-layer" id="afterLayer">
@@ -102,121 +211,86 @@
         <input id="compareRange" class="sr-only" type="range" min="5" max="95" value="50" aria-label="Before and After comparison slider" />
         <p class="demo-caption" id="demoCaption">Ordinary living room transformed into a warm Japanese architectural interior (perspective-matched AI-generated concept).</p>
       </div>
-    </section>
 
-    <!-- SIX CORE LAYERS -->
-    <section id="layers" class="section" aria-labelledby="pillars-title">
-      <div class="section-head">
-        <p class="eyebrow">THE ARCHITECTURE OF PERCEPTION</p>
-        <h2 id="pillars-title">Reality is only the beginning.</h2>
-        <p class="section-sub">Four interconnected camera layers powered by a natural voice companion and private local-first visual memory.</p>
-      </div>
-
-      <div class="grid">
-        <article class="card">
-          <span class="tag">NEW IN AURA 3.0 · ENGLISH</span>
-          <h3>AURA LIVE</h3>
-          <p>Start a face-to-face AI video call powered by Nuance Labs. Switch between front and rear cameras mid-call, double-tap to swap views, and ask AURA to transform what she sees.</p>
-        </article>
-
-        <article class="card">
-          <span class="tag">FREE ON-DEVICE · CLOUD OPTION</span>
-          <h3>UNDERSTAND</h3>
-          <p>Point your camera at objects, signs, menus, or architecture for instant on-device recognition, translation, and grounded answers.</p>
-        </article>
-
-        <article class="card">
-          <span class="tag">SPATIAL TRANSFORMATION</span>
-          <h3>REIMAGINE</h3>
-          <p>Transform living rooms, exteriors, cars, or gardens with curated styles or custom instructions while preserving real perspective.</p>
-        </article>
-
-        <article class="card">
-          <span class="tag">PAST &amp; 2150</span>
-          <h3>TIME TRAVEL</h3>
-          <p>Step 10, 100, or 1,000 years into the past—or imagine 2150—with AI reconstructions clearly separated from verified historical facts.</p>
-        </article>
-
-        <article class="card">
-          <span class="tag">LIVING MEMORIES</span>
-          <h3>MY WORLD</h3>
-          <p>Keep original photos, videos, and every AI variation in a private local-first diary protected by Face ID—search, export, or delete anytime.</p>
-        </article>
-
-        <article class="card">
-          <span class="tag">ALWAYS FREE</span>
-          <h3>CAMERA &amp; 4K VIDEO</h3>
-          <p>Capture reality in stunning detail. Full-resolution native photography, 4K video, and on-device Vision with zero cloud dependency.</p>
-        </article>
+      <div class="editorial-wide reveal">
+        <img src="assets/lifestyle-ipad-reimagine.jpg?v=20261219a" alt="Hands holding an iPad Pro running AURA Reimagine inside a modern living room" loading="lazy" />
       </div>
     </section>
 
-    <!-- REAL IN-APP CAPABILITIES SHOWCASE -->
-    <section class="section" aria-labelledby="showcase-title">
-      <div class="section-head">
-        <p class="eyebrow">EVERYDAY INTELLIGENCE</p>
-        <h2 id="showcase-title">Built for the real world.</h2>
-        <p class="section-sub">From translating documents and identifying plants to exploring landmarks and saving 9:16 transformation reels.</p>
+    <!-- 4. TIME TRAVEL -->
+    <section id="timetravel" class="section experience-section" aria-labelledby="timetravel-title">
+      <div class="section-head reveal">
+        <div class="status-row center">
+          <p class="eyebrow">TIME TRAVEL</p>
+          <span class="badge-live">Available Now</span>
+        </div>
+        <h2 id="timetravel-title">Step into 1520. Or 2150.</h2>
+        <p class="section-sub">Explore AI-generated historical reconstructions and futuristic visions of real places around you — clearly labeled as AI interpretations.</p>
       </div>
 
-      <div class="showcase-grid">
-        <figure class="phone-tile">
-          <div class="iphone-frame compact">
-            <img src="assets/vision-document-phone.jpg?v=20261210b" alt="AURA reading and translating documents" loading="lazy" />
+      <div class="pair-grid reveal">
+        <figure class="device-figure">
+          <div class="device-iphone-17 showcase-phone">
+            <div class="device-bezel-iphone">
+              <div class="dynamic-island" aria-hidden="true"></div>
+              <div class="device-screen-iphone">
+                <img src="assets/screens/iphone-05.jpg?v=20261219a" alt="AURA Time Travel 1520 historical reconstruction on iPhone 17 Pro Max" loading="lazy" />
+              </div>
+            </div>
           </div>
-          <figcaption>Documents &amp; Translation</figcaption>
+          <figcaption>1520 · AI Historical Reconstruction</figcaption>
         </figure>
-        <figure class="phone-tile">
-          <div class="iphone-frame compact">
-            <img src="assets/vision-cooking-phone.jpg?v=20261210b" alt="AURA assisting with cooking ingredients" loading="lazy" />
+
+        <figure class="device-figure">
+          <div class="device-iphone-17 showcase-phone">
+            <div class="device-bezel-iphone">
+              <div class="dynamic-island" aria-hidden="true"></div>
+              <div class="device-screen-iphone">
+                <img src="assets/screens/iphone-06.jpg?v=20261219a" alt="AURA Time Travel 2150 future vision on iPhone 17 Pro Max" loading="lazy" />
+              </div>
+            </div>
           </div>
-          <figcaption>Everyday Guidance</figcaption>
-        </figure>
-        <figure class="phone-tile">
-          <div class="iphone-frame compact">
-            <img src="assets/vision-plant-phone.jpg?v=20261210b" alt="AURA identifying plants and nature" loading="lazy" />
-          </div>
-          <figcaption>Nature &amp; Botanicals</figcaption>
-        </figure>
-        <figure class="phone-tile">
-          <div class="iphone-frame compact">
-            <img src="assets/vision-outfit-phone.jpg?v=20261210b" alt="AURA analyzing style and design" loading="lazy" />
-          </div>
-          <figcaption>Style &amp; Objects</figcaption>
+          <figcaption>2150 · Biophilic Future Vision</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- AURA LIVE & VIDEO EXPORT -->
-    <section id="live" class="section split-section" aria-labelledby="voice-title">
-      <div class="split-copy">
-        <p class="eyebrow">AURA LIVE · FACE-TO-FACE WITH AI</p>
-        <h2 id="voice-title">Show AURA your world. Explore together in real time.</h2>
-        <p class="section-sub left">
-          Have a natural, expressive video conversation with AURA (English). Point your camera at architecture, interiors, or art, and ask her to analyze, reimagine, or travel through time—with clear credit confirmation before any generation.
-        </p>
-        <ul class="feature-list">
-          <li><strong>FaceTime-Grade Controls:</strong> Corner-snapping picture-in-picture, double-tap to swap views, hideable self-preview, and automatic call interruption handling.</li>
-          <li><strong>Privacy &amp; Private Mode:</strong> Explicit camera/mic consent before every call, opt-in personalization, and a one-tap Private Conversation Mode in Settings.</li>
-          <li><strong>On-Device 9:16 Video Export:</strong> Smooth wipe, zoom, or crossfade reels rendered privately on iPhone and iPad.</li>
-        </ul>
-      </div>
-      <div class="split-visual">
-        <div class="iphone-frame">
-          <img src="assets/aura-plaza.jpg?v=20261218a" alt="AURA Live rear camera exploring architecture" loading="lazy" />
+    <!-- 5. LIVING MEMORIES -->
+    <section id="memories" class="section experience-section" aria-labelledby="memories-title">
+      <div class="experience-grid">
+        <div class="experience-copy reveal">
+          <div class="status-row">
+            <p class="eyebrow">MY WORLD</p>
+            <span class="badge-live">Available Now</span>
+          </div>
+          <h2 id="memories-title">Living Memories.</h2>
+          <p class="section-sub left">
+            Every original photo, 4K video, and AI variation stays in a private local-first visual diary protected by Face ID and Android Biometrics — with on-device 9:16 video export.
+          </p>
+        </div>
+
+        <div class="experience-visual reveal">
+          <div class="device-ipad-pro memories-ipad">
+            <div class="device-bezel-ipad">
+              <div class="ipad-camera" aria-hidden="true"></div>
+              <div class="device-screen-ipad">
+                <img src="assets/screens/ipad-07.jpg?v=20261219a" alt="AURA My World Living Memories visual diary on iPad Pro" loading="lazy" />
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- MEMBERSHIP PREVIEW -->
+    <!-- MEMBERSHIP -->
     <section id="membership" class="section" aria-labelledby="membership-title">
-      <div class="section-head">
-        <p class="eyebrow">AURA 3.0 MEMBERSHIP</p>
+      <div class="section-head reveal">
+        <p class="eyebrow">MEMBERSHIP</p>
         <h2 id="membership-title">Simple, transparent Aura Credits.</h2>
-        <p class="section-sub">Native photography, 4K video, on-device intelligence, local memory, and 9:16 video rendering are always free. Cloud AI uses universal Aura Credits.</p>
+        <p class="section-sub">Native 4K camera, on-device Vision, local memory, and 9:16 video rendering are always free.</p>
       </div>
 
-      <div class="pricing-grid">
+      <div class="pricing-grid reveal">
         <article class="price-card">
           <span class="tier-name">AURA Explorer</span>
           <div class="tier-price">Free</div>
@@ -224,8 +298,8 @@
           <ul>
             <li>Unlimited native camera &amp; 4K video</li>
             <li>Unlimited on-device Vision &amp; OCR</li>
-            <li>Local-first visual memory</li>
-            <li>Access to cloud AI via credits</li>
+            <li>Local-first Living Memories</li>
+            <li>Cloud AI via credits</li>
           </ul>
         </article>
 
@@ -237,7 +311,7 @@
           <ul>
             <li>All Explorer features included</li>
             <li>Clean unbranded 9:16 video exports</li>
-            <li>Reimagine, Time Travel &amp; Voice</li>
+            <li>Reimagine &amp; Time Travel</li>
             <li>Top-up packs that never expire</li>
           </ul>
         </article>
@@ -249,12 +323,34 @@
           <ul>
             <li>All AURA Plus features included</li>
             <li>Access to advanced AI models</li>
-            <li>Extended realtime voice sessions</li>
             <li>Priority cloud capacity</li>
+            <li>Ready for AURA Live (Coming Soon)</li>
           </ul>
         </article>
       </div>
-      <p class="demo-caption" style="margin-top:20px;">Non-expiring Credit Packs: 100 (€3.99), 300 (€8.99), 750 (€19.99), 1,500 (€39.99). Cloud Understand: 1 credit · Reimagine / Time Travel: 6 credits · AURA Live: 12 credits/min (1 cr / 5s, 60s free introduction for eligible new users).</p>
+      <p class="demo-caption" style="margin-top:24px;">Credit Packs: 100 (€3.99), 300 (€8.99), 750 (€19.99), 1,500 (€39.99) · Cloud Understand: 1 cr · Reimagine / Time Travel: 6 cr · AURA Live (Coming Soon): 12 cr/min with 60s intro.</p>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section final-cta reveal" aria-labelledby="cta-title">
+      <h2 id="cta-title">Experience AURA today.</h2>
+      <p class="section-sub">Available for iPhone, iPad, and Android.</p>
+      <div class="store-actions center">
+        <a class="store-btn store-btn-primary" href="https://apps.apple.com/app/auraworld/id6785294588" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg>
+          <span>
+            <small>Download on the</small>
+            <strong>App Store</strong>
+          </span>
+        </a>
+        <a class="store-btn store-btn-secondary" href="https://play.google.com/store/apps/details?id=com.bamboos.aura" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" width="19" height="19"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.33V3.144c0-.517.224-.995.61-1.33zm1.42-.916l11.27 6.49-2.81 2.81-8.46-9.3zm12.48 7.187l2.97 1.71c.97.56.97 1.96 0 2.52l-2.97 1.71-3.1-3.1 3.1-2.84zM5.03 23.102l8.46-9.3 2.81 2.81-11.27 6.49z"/></svg>
+          <span>
+            <small>Get it on</small>
+            <strong>Google Play</strong>
+          </span>
+        </a>
+      </div>
     </section>
   </main>
 
@@ -272,6 +368,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=20261210b"></script>
+  <script src="script.js?v=20261219a"></script>
 </body>
 </html>
